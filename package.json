@@ -1,0 +1,29 @@
+{
+  "name": "automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:course-list": "playwright test tests/academic-planning/course-list",
+    "test:course-list:headed": "playwright test tests/academic-planning/course-list --project=chromium --headed",
+    "test:course-list:functional": "playwright test tests/academic-planning/course-list/functional",
+    "test:course-list:functional:headed": "playwright test tests/academic-planning/course-list/functional --project=chromium --headed",
+    "test:course-list:e2e": "playwright test tests/academic-planning/course-list/e2e",
+    "test:course-list:e2e:headed": "playwright test tests/academic-planning/course-list/e2e --project=chromium --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "imap-simple": "^5.1.0",
+    "mailparser": "^3.9.8"
+  }
+}
